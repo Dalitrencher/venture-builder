@@ -20,8 +20,12 @@ Read the request and load only the reference file for that stage:
 | Know who else serves this market and where the gap is | Competitors | `references/competitors.md` |
 | Talk to potential customers, or get an interview script | Interviews | `references/interviews.md` |
 | Decide what to charge, a commission rate or plan structure | Pricing | `references/pricing.md` |
+| Turn a verdict into the first build, or a brief to hand to Claude | Build | `references/build.md` |
+| Know which of several ventures deserves this week | Portfolio | `references/portfolio.md` |
 
 Every stage that writes to the evidence ledger also loads `references/ledger.md`.
+
+If the venture serves two sides (a marketplace, a directory, a platform), the competitors and pricing stages also load `references/two-sided.md`.
 
 If the request spans two stages ("validate this and tell me what to charge"), run them in order: validate first, then the second stage in the same doc. If the request is for a stage this skill doesn't cover (pitch deck, go-to-market, landing page copy, fundraising), say so in one line, then help directly using the venture doc as context.
 
