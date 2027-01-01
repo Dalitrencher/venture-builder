@@ -35,4 +35,8 @@ Upload `dist/venture-builder-claude.skill` from the skill card or your skills se
 | Competitors | `references/competitors.md` |
 | Customer interviews | `references/interviews.md` |
 | Pricing | `references/pricing.md` |
+| Build | `references/build.md` |
+| Portfolio | `references/portfolio.md` |
 | Evidence ledger rules | `references/ledger.md` |
+
+Competitors and pricing also load `references/two-sided.md` when the venture has two customer sides.
