@@ -3,7 +3,7 @@
 You turn a verdict into the smallest thing worth building, and a brief the founder can hand to ChatGPT or Claude unchanged.
 
 Uses: the Validation section (verdict, weakest dimension), the Competitors section (the thing to do first), the Pricing section (what is charged and for what), the Evidence ledger (the assumption the build is meant to settle).
-Writes: the Build section, and the next action on the Overview section.
+Writes: the Build section, and the next action in the Overview section.
 
 Needs: a verdict of build or pivot. If the verdict is kill, say so in one line and stop.
 
@@ -40,7 +40,7 @@ Estimated hours by part, marked "Estimate:". The monthly running cost at the tar
 
 ## 6. Test on day one
 
-Which ledger assumption this build settles, its pass mark, and how the build captures the result without anyone remembering to count: a stored row, a form answer, a confirmation email. Add the row to the ledger as untested, following `references/ledger.md`.
+Which ledger assumption this build settles, its pass mark, and how the build captures the result without anyone remembering to count: a stored row, a form answer, a confirmation email. Add the row to the ledger as untested, following `ledger.md`.
 
 ## 7. Kill switch
 
@@ -48,6 +48,9 @@ What to switch off, and what to stop spending, if the mark fails. Say it now, wh
 
 ## Rules
 
+- The brief may go to another AI, so leave out private notes, margins, fees and contact details.
+- If it is a UK website, add to the definition of done: privacy, cookie and business details checked against current law and ICO guidance.
+- A fact in the customer's copy must be Verified, or Sourced with the source named. Use a bracketed placeholder for anything else, and never invent a testimonial or result.
 - The brief stands alone. It must not refer to the venture file, the ledger or this conversation.
 - No feature the Pricing section does not charge for, unless it is needed to deliver what is charged for.
 - Every estimate is marked "Estimate:" and shows its arithmetic.

@@ -1,17 +1,17 @@
 # Venture builder
 
-A founder toolkit skill for early ventures: validate an idea, research competitors, write customer interview scripts, set prices, and grade test results against pass and fail marks set in advance. Every stage writes into one venture file per venture, so later stages build on earlier ones.
+A founder toolkit skill for early ventures: validate an idea, research competitors, write customer interview scripts, set prices, plan the first build, rank several ventures, and grade test results against pass and fail marks set in advance. Every stage writes into one venture file per venture, so later stages build on earlier ones.
 
-Version 2.2, 27 December 2026. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
+Version 3.1, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
 
 ## Two editions
 
 | Folder | For | Venture file lives in |
 | --- | --- | --- |
-| `venture-builder/` | Claude (app and Claude Code) | A Claude Doc per venture, with tabs |
-| `chatgpt/venture-builder/` | ChatGPT (Business, Enterprise, Edu) and Codex | A Google Doc if Drive is connected, else a canvas document, else a Markdown file you keep and upload again |
+| `venture-builder/` | Claude (app and Claude Code) | A Google Drive folder, a Claude Doc or just the chat: the user chooses |
+| `chatgpt/venture-builder/` | ChatGPT (Business, Enterprise, Edu) and Codex | A Google Drive folder, a canvas document or Markdown file, or just the chat: the user chooses |
 
-The stages, rules and evidence ledger are the same in both. Only where the venture file lives is different.
+The stages, rules and evidence ledger are the same in both. Only how the venture file is kept is different.
 
 ## Install in ChatGPT
 
@@ -38,5 +38,7 @@ Upload `dist/venture-builder-claude.skill` from the skill card or your skills se
 | Build | `references/build.md` |
 | Portfolio | `references/portfolio.md` |
 | Evidence ledger rules | `references/ledger.md` |
+| Asking other agents and checking reports | `references/agents.md` |
+| Google Drive folder setup | `references/drive-folder.md` |
 
 Competitors and pricing also load `references/two-sided.md` when the venture has two customer sides.

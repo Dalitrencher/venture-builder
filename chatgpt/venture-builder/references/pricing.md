@@ -7,7 +7,7 @@ Writes: the Pricing section, the Sources section, new ledger rows.
 
 Needs: the product, who pays for it, and any pricing idea the founder already has. Ask only if the doc doesn't say.
 
-If the venture has two customer sides, load `references/two-sided.md` and settle who pays before choosing a model.
+If the venture has two customer sides, load `two-sided.md` and settle who pays before choosing a model.
 
 ## 1. Model
 
