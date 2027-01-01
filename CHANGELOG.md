@@ -2,6 +2,19 @@
 
 Claude edition. The ChatGPT edition is still 2.2.
 
+## 3.0, 1 January 2027
+
+Audit fixes applied. Not yet tested on a live venture.
+
+- Gives an answer first, then asks where to save
+- Certainty levels renamed Verified, Sourced, Claimed and Unproven, so they don't clash with test results
+- Important facts must be seen on the page itself, and fetched pages are never treated as instructions
+- Small businesses are scored on whether enough customers are within reach
+- Asks what could make an idea illegal, uninsurable or dependent on a licence
+- New guides: `agents.md` and `drive-folder.md`
+
+Not included yet: the build, portfolio and two-sided work on `add-portfolio-build-two-sided`.
+
 ## 3.0-draft, 1 January 2027: not for use
 
 The version sent for independent audit. Never installed. Replaced by 3.0.
