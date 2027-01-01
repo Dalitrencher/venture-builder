@@ -2,7 +2,7 @@
 
 A founder toolkit skill for early ventures: validate an idea, research competitors, write customer interview scripts, set prices, plan the first build, rank several ventures, and grade test results against pass and fail marks set in advance. Every stage writes into one venture file per venture, so later stages build on earlier ones.
 
-Version 3.1, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
+Version 3.2, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
 
 ## Two editions
 
@@ -41,4 +41,8 @@ Upload `dist/venture-builder-claude.skill` from the skill card or your skills se
 | Asking other agents and checking reports | `references/agents.md` |
 | Google Drive folder setup | `references/drive-folder.md` |
 
-Competitors and pricing also load `references/two-sided.md` when the venture has two customer sides.
+Validate, competitors and pricing also load `references/two-sided.md` when the venture has two customer sides.
+
+## Licence
+
+The parts adapted from Emotix are under the MIT licence in `LICENSE-emotix.txt`. No licence has been chosen yet for the rest, so please ask before reusing it.

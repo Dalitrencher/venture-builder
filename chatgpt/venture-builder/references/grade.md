@@ -26,7 +26,7 @@ One row per ledger assumption, new results first:
 
 - **Confirmed**: the result meets the pass mark as written
 - **Refuted**: the result meets the fail mark. With no fail mark written, the result reached less than half the pass mark
-- **Mixed**: it landed between the two, or the test was cut short. Say how many more tries would settle it
+- **Mixed**: it landed between the two, or the test was cut short. Propose a new test, with its own row and marks. Don't add tries to this one
 - **Untested**: no result yet
 - **No mark**: there is a result, but nobody wrote a bar beforehand. Don't grade it. Propose a mark for the next test
 
@@ -46,7 +46,7 @@ Then one sentence on what that means under the founder's own rule. Don't soften 
 Quote the saved verdict with its date, then pick one:
 
 - **It stands**, and which result supports it
-- **It changes**, to build, pivot or kill, and which result changed it
+- **It changes**, to build, pivot, kill or not enough evidence, and which result changed it
 - **Too early to say**, and the one result that would decide it
 
 If a result refutes something the founder likes, say so in the first three lines of the reply, not the last.

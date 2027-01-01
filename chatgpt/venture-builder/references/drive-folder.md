@@ -25,6 +25,8 @@ The project pad holds the same sections as the single doc, so a venture can move
 
 ## Who can open what
 
+"Agents" here means outside AIs asked to research something. The user's own assistant works through the user's account, so it can read the pad and run the portfolio stage. It never copies fees or private notes into a prompt, the Inbox or Client-safe.
+
 | Folder | Agents' account | People |
 | --- | --- | --- |
 | _Start here | View | View |
@@ -35,6 +37,7 @@ The project pad holds the same sections as the single doc, so a venture can move
 - Agents use one Google account per team, with nothing else in it, never a personal account. People use their own accounts.
 - Share each folder on its own. Sharing the whole venture folder would show agents the user's fees, notes and decisions.
 - Edit access lets an agent change or delete anything in the Inbox, and sometimes share it. Keep nothing there that exists nowhere else.
+- Before sharing anything from Client-safe, write in the pad what was shared, with whom, the date and who approved it.
 - When a venture ends, remove the agents' access.
 
 ## Reports

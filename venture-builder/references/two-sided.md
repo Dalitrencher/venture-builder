@@ -1,6 +1,6 @@
 # The two-sided venture
 
-A reference for ventures that only work when two groups both turn up: a marketplace, a directory, a platform, a matching service. The competitors and pricing stages load this file when the venture has two sides. It is not a stage.
+A reference for ventures that only work when two groups both turn up: a marketplace, a directory, a platform, a matching service. The validate, competitors and pricing stages load this file when the venture has two sides. It is not a stage.
 
 ## 1. Is it two-sided?
 

@@ -2,6 +2,22 @@
 
 Versions 2.3, 3.0-draft and 3.0 were for the Claude edition only. The ChatGPT edition went from 2.2 to 3.1.
 
+## 3.2, 1 January 2027
+
+Fixes from two rounds of outside review. Not yet tested on a live venture, or inside ChatGPT.
+
+- New verdict: not enough evidence
+- Each score has its own guide, any 1 must be settled before building, and unclear totals use the lower band
+- Checks that the founder has the hours to earn the target
+- Pass marks need a reason, and extra tries are a new test
+- Ledger allows noted typo fixes and the removal of personal details
+- Interview recordings: where they are kept, who hears them, when they are deleted
+- Clearer rules on what "agents" means, which prices go in a brief, and what "Verified" proves
+- Money and deadlines come first when ranking ventures
+- Two-sided ventures are checked at the validate stage
+
+Left for later: a worked example from a real venture, an automatic check that install files match their source, and a licence for the new material.
+
 ## 3.1, 1 January 2027
 
 Not yet tested on a live venture, or inside ChatGPT.
