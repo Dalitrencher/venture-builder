@@ -11,6 +11,8 @@ Needs: the product or market, and the target customer. Ask only if the doc doesn
 
 Search the web before you write anything.
 
+If the venture has two customer sides, load `two-sided.md` and run the landscape once per side.
+
 ## 1. Landscape
 
 5 to 12 competitors. Include direct ones, indirect ones, and at least one informal substitute (a WhatsApp or Facebook group, word of mouth, a spreadsheet, doing it yourself) when that is what customers really use.

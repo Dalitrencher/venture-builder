@@ -1,13 +1,13 @@
 ---
 name: venture-builder
-description: Toolkit for an early venture, yours or a client's. Use to validate an idea, grade test results, research competitors, write customer interview scripts, set prices, or check another AI's report.
+description: Toolkit for an early venture, yours or a client's. Use to validate an idea, grade tests, research competitors, script interviews, set prices, write a build brief, rank ventures or check an AI's report.
 ---
 
 # Venture builder
 
-One skill for the early stages of a venture: is it worth doing, who else is out there, what customers really do, and what to charge. Every stage writes into the same venture file, so later stages build on earlier ones, across chats, devices and people.
+One skill for the early stages of a venture: is it worth doing, who else is out there, what customers really do, what to charge, what to build first, and which venture deserves the week. Every stage writes into the same venture file, so later stages build on earlier ones, across chats, devices and people.
 
-Version 3.0, 1 January 2027. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). One venture file, in a Google Drive folder or a single doc, replaces the `founder/` folder.
+Version 3.1, 1 January 2027. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). One venture file, in a Google Drive folder or a single doc, replaces the `founder/` folder.
 
 The founder may be the user or someone the user is assessing. If it is someone else's venture, write for the user, keep the user's own fees and notes out of anything shared, and add one section to the Overview: how the user could help.
 
@@ -40,10 +40,14 @@ Read the request and load only the reference file for that stage:
 | Know who else serves this market and where the gap is | Competitors | `references/competitors.md` |
 | Talk to potential customers, or get an interview script | Interviews | `references/interviews.md` |
 | Decide what to charge, a commission rate or plan structure | Pricing | `references/pricing.md` |
+| Turn a verdict into the first build, or a brief to hand to Claude or ChatGPT | Build | `references/build.md` |
+| Know which of several ventures deserves this week | Portfolio | `references/portfolio.md` |
 
 Every stage that writes to the evidence ledger also loads `references/ledger.md`. Load `references/agents.md` when something important is blocked here, or when the user brings a report from another agent.
 
 If the venture needs a UK website, say that privacy, cookie and business details need their own check against current law and ICO guidance. This skill doesn't cover them.
+
+If the venture serves two sides (a marketplace, a directory, a platform), the competitors and pricing stages also load `references/two-sided.md`.
 
 If the request spans two stages ("validate this and tell me what to charge"), run them in order: validate first, then the second stage in the same doc. If the request is for a stage this skill doesn't cover (pitch deck, go-to-market, landing page copy, fundraising), say so in one line, then help directly using the venture doc as context.
 
@@ -56,9 +60,12 @@ Each venture has one file, titled "Venture file: [venture name]" as a single doc
 3. **Competitors**: the landscape, comparison table, gaps and threats.
 4. **Interviews**: the script, screening and analysis framework.
 5. **Pricing**: the model, prices, unit economics and launch plan.
-6. **Evidence ledger**: every assumption with its pass and fail marks, and the results log.
-7. **Sources**: every outside figure with its link, the date checked and its certainty level, split into pages opened and search results only.
-8. **Waiting on**: what is still unknown, which agent or person was asked, and when.
+6. **Build**: the first version, what is left out, the build brief and the kill switch.
+7. **Evidence ledger**: every assumption with its pass and fail marks, and the results log.
+8. **Sources**: every outside figure with its link, the date checked and its certainty level, split into pages opened and search results only.
+9. **Waiting on**: what is still unknown, which agent or person was asked, and when.
+
+The portfolio stage covers several ventures, so it has its own file, titled "Portfolio". It never writes to a venture file.
 
 Create a tab only when its stage first runs. If tabs aren't available, use top-level headings in the same order.
 

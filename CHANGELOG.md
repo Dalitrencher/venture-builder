@@ -1,6 +1,16 @@
 # Changelog
 
-Claude edition. The ChatGPT edition is still 2.2.
+Versions 2.3, 3.0-draft and 3.0 were for the Claude edition only. The ChatGPT edition went from 2.2 to 3.1.
+
+## 3.1, 1 January 2027
+
+Not yet tested on a live venture, or inside ChatGPT.
+
+- New build stage: the smallest first version and a brief to hand to an AI
+- New portfolio stage: which of several ventures deserves the week
+- New two-sided guide for marketplaces, directories and platforms
+- Build briefs leave out private details and never invent testimonials
+- ChatGPT edition brought level with the Claude edition
 
 ## 3.0, 1 January 2027
 
@@ -12,8 +22,6 @@ Audit fixes applied. Not yet tested on a live venture.
 - Small businesses are scored on whether enough customers are within reach
 - Asks what could make an idea illegal, uninsurable or dependent on a licence
 - New guides: `agents.md` and `drive-folder.md`
-
-Not included yet: the build, portfolio and two-sided work on `add-portfolio-build-two-sided`.
 
 ## 3.0-draft, 1 January 2027: not for use
 

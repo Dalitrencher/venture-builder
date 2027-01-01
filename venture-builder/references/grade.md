@@ -59,7 +59,7 @@ For every refuted assumption, check the other tabs (Competitors, Pricing, Interv
 
 ## 6. The next test
 
-One test for the riskiest assumption still open: exact steps, pass and fail marks set now, under 2 weeks and £150. Add it to the ledger as untested.
+One test for the riskiest assumption still open: exact steps, pass and fail marks set now, under 2 weeks and inside the founder's budget. If no budget is known, assume up to £150 and say so. Add it to the ledger as untested.
 
 ## Rules
 

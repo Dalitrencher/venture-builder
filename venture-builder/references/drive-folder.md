@@ -6,6 +6,7 @@ Use this when the user chose Google Drive.
 Ventures/
   _Start here             how it works, who to ask, prompts
   _Template               copied for each new venture
+  _Portfolio              which venture deserves this week
   [Venture name]/
     00 Project pad        the one page to read
     01 Inbox              reports and proof arrive here
@@ -27,7 +28,7 @@ The project pad holds the same sections as the single doc, so a venture can move
 | Folder | Agents' account | People |
 | --- | --- | --- |
 | _Start here | View | View |
-| 00 Project pad, 02 Checked | No access | The team |
+| _Portfolio, 00 Project pad, 02 Checked | No access | The team |
 | 01 Inbox | Edit | The team |
 | 03 Client-safe | No access | The team, and whoever the user approves |
 
