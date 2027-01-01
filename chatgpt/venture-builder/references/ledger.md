@@ -19,6 +19,7 @@ Under the table, a **Results log**, newest first, one line per result:
 ## Rules for writing to it
 
 - Add, never erase. Keep every row and every log line. The Assumption, Test, Pass, Fail and Set cells never change once written. Only Status changes, and the log grows.
+- Two exceptions. A typo can be corrected, with a dated line in the log saying what changed. Personal details are deleted at once, or when the person asks, and the log says only that something was removed.
 - Number new assumptions after the highest ID in the table. Never reuse an ID.
 - Don't add the same assumption twice. Same belief with a new test or a new mark: add a new row with "Replaces A1" at the start of its Test cell. The old row stays. If it had no result yet, its Status becomes Replaced, so it isn't counted as open twice.
 - Write a pass mark only before the result is known. If there was no mark when the result came in, write "None set before the result" in the Pass cell.

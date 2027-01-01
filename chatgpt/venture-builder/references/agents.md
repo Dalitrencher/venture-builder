@@ -4,15 +4,15 @@
 
 A starting list, not a promise. These tools change often.
 
-| Need | Ask first | Known limits | What we saw, January 2027 |
-| --- | --- | --- | --- |
-| Instagram, Facebook, Threads | Muse or Meta AI | Only posts the account can see, reportedly from January 2025 on | Gave a full Instagram report |
-| TikTok | A person with the app | Stops at a sign-up page without an account | Instinct got a partial read |
-| X | Grok | Live search reportedly limited on the free plan | Not tested |
-| YouTube, Google Maps | Gemini | Limits on uploaded video length | Not tested |
-| Reddit | Perplexity or ChatGPT | Patchy, and sources disagree | Not tested |
-| Multi-step website jobs | Instinct or ChatGPT | Instinct says it stops at new accounts and most bot checks | Instinct read public pages well |
-| UK law and ICO rules | Claude with a UK legal connector, or the official sites | The sites are sometimes down | Mostly worked |
+| Need | Ask first | Known limits (January 2027) |
+| --- | --- | --- |
+| Instagram, Facebook, Threads | Muse or Meta AI | Only posts the account can see. Worked for Instagram |
+| TikTok | Your own browser tool, then a person with the app | Varies. A profile and its counts loaded signed out on 1 January 2027, but the videos didn't. It can also stop at a sign-up page |
+| X | Grok | Not tested |
+| YouTube, Google Maps | Gemini | Not tested |
+| Reddit | Perplexity or ChatGPT | Not tested, and sources disagree |
+| Multi-step website jobs | Instinct or ChatGPT | Stops at new accounts and most bot checks |
+| UK law and ICO rules | The official sites, or a legal connector | Sites are sometimes down |
 
 If you are one of these agents, skip your own row.
 

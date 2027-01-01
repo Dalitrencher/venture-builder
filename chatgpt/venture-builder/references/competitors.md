@@ -13,7 +13,7 @@ If the venture has two customer sides, load `two-sided.md` and run the landscape
 
 ## 1. Landscape
 
-5 to 12 competitors. Include direct ones, indirect ones, and at least one informal substitute (a WhatsApp or Facebook group, word of mouth, a spreadsheet, doing it yourself) when that is what customers really use.
+5 to 8 competitors. Include direct ones, indirect ones, and at least one informal substitute (a WhatsApp or Facebook group, word of mouth, a spreadsheet, doing it yourself) when that is what customers really use.
 
 Always check for free or public alternatives that serve the same customers, and include any you find: a council or regional office (a film office, a business hub, a trade body), a free public directory, or a government scheme. They often cost the customer nothing, so they set the bar a paid offer has to beat. Some are better treated as partners or channels than as rivals: say which.
 
@@ -27,7 +27,7 @@ For each competitor:
 
 ## 2. Comparison table
 
-One table comparing all of them across 8 to 12 things that matter to customers in this market. Yes, No, Partial or Unknown. "Unknown" beats a guess. Add a column for the founder's venture, marked Planned, Building or Live.
+One table comparing all of them across the 5 to 8 things that matter most to customers in this market. Yes, No, Partial or Unknown. "Unknown" beats a guess. Add a column for the founder's venture, marked Planned, Building or Live.
 
 Unknown should be rare on the rows the positioning rests on. If the founder's edge is an area (a region, a town) or a niche, search each main competitor for it (for example, the competitor's name plus the area) before filling that row, and put the example you found in the cell ("Yes: a studio in that town from £25 an hour"). If more than half of a row is Unknown, do more searches before writing the gaps.
 

@@ -1,5 +1,5 @@
 interface:
   display_name: "Venture builder"
-  short_description: "Validate, research, interview, price, grade and plan the first build of a venture, in one venture file"
+  short_description: "Validate, price, build and launch a venture"
 policy:
   allow_implicit_invocation: true
