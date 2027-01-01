@@ -7,7 +7,7 @@ description: Founder toolkit for an early venture or side project, kept in one C
 
 One skill for the early stages of a venture: is it worth doing, who else is out there, what customers really do, and what to charge. Every stage writes into the same Claude Doc for that venture, so later stages build on earlier ones, across chats and devices.
 
-Version 2.2, 27 December 2026. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). Rebuilt for the Claude app: a Claude Doc per venture replaces the `founder/` folder.
+Version 2.3, 1 January 2027. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). Rebuilt for the Claude app: a Claude Doc per venture replaces the `founder/` folder.
 
 ## Pick the stage
 
@@ -72,6 +72,27 @@ Before scoring, recommending a pivot or proposing a test, know the founder's ope
 - No source: write "Estimate:" and show the arithmetic. Write "Not found" only after at least one real search for that item, and say what you searched.
 - Before claiming a gap ("nobody covers X", "no one serves area Y"), search each main competitor for X or Y, and check the public bodies and free directories that serve the same customers. A gap claimed without that check is an assumption, so label it one.
 - Name the date for anything that changes over time.
+
+### When research fails, hand it to another agent
+
+Trigger this when something a verdict, price or client document leans on can't be checked here: a sign-in wall, a blocked page, a platform that can't be searched, or two honest tries with no answer. Don't trigger it for small details, or before trying.
+
+1. **Say it plainly in chat:** "I couldn't check [item] because [reason]. [Agent] may be able to. Here is a prompt to paste." Don't bury it in the doc, and don't guess the answer.
+2. **Pick the agent by what it can reach.** Muse or Meta AI for public Instagram, Facebook and Threads posts. Instinct for TikTok, and sites or tasks that need a general agent. If neither fits, ask the user to look themselves and say exactly what to note. These tools change often, so if one can't do the job, try the next.
+3. **Write a ready-to-paste prompt** in a code block that includes: the exact account or page, the facts needed, the date range, a link and date for each finding, "Write 'not found' instead of guessing", and an instruction to keep what was seen apart from opinion.
+4. **Carry on** with the parts that don't depend on it. Mark the gap "Waiting on [agent]" in the Sources tab.
+5. **When the answer comes back,** treat it as search results only. Open the links behind any fact that matters. If they can't be opened here, ask the user for a screenshot, or label the fact "Reported by [agent], not verified". Never put an unverified fact in a client document as if it were checked.
+
+Limits for every handoff prompt:
+
+- Public business accounts and pages only. Nothing about a person's private life, family, home or personal accounts.
+- Don't name or profile followers, commenters or clients. Counts and themes are enough.
+- Look only: no following, liking, messaging or signing in to anyone else's account.
+- Don't paste private notes, prices, margins or contact details into another agent.
+
+### Check before calling it ready
+
+Before saying a client document is ready, reopen the source for every fact in it, including anything found before this skill was loaded. Open the venture's own domain in a browser. An availability search alone never proves that a domain is free or that a site doesn't exist. Redo every sum.
 
 ### Facts about the founder's venture
 
