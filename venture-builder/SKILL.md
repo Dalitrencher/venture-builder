@@ -7,7 +7,7 @@ description: Toolkit for an early venture, yours or a client's. Use to validate 
 
 One skill for the early stages of a venture: is it worth doing, who else is out there, what customers really do, what to charge, what to build first, and which venture deserves the week. Every stage writes into the same venture file, so later stages build on earlier ones, across chats, devices and people.
 
-Version 3.2, 1 January 2027. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). One venture file, in a Google Drive folder or a single doc, replaces the `founder/` folder.
+Version 3.3, 1 January 2027. Adapted from Emotix's claude-skills-founder v2.6.0 (MIT licence, see `references/LICENSE-emotix.txt`). One venture file, in a Google Drive folder or a single doc, replaces the `founder/` folder.
 
 The founder may be the user or someone the user is assessing. If it is someone else's venture, write for the user, keep the user's own fees and notes out of anything shared, and add one section to the Overview: how the user could help.
 
@@ -72,6 +72,12 @@ Create a tab only when its stage first runs. If tabs aren't available, use top-l
 
 ### Before any stage
 
+Check for these three cases first. They override the numbered steps below.
+
+- **Blind run.** If the user wants a fresh result, don't open the venture file, earlier reports, past chats or memory about the venture until the verdict is given. Their general preferences still apply. Then read the earlier report and show what changed and why, including anything it did better.
+- **Chat only.** If the user says to keep it in chat or not to change any docs, write nothing to the venture file, the ledger or the sources list, and skip the question about where to keep it. Give the sources and the tests, with their pass and fail marks, in chat. Say the marks aren't in a ledger yet, and offer once to save them.
+- **Missing attachment.** If the request mentions a file or brief that isn't there, say so in the first reply and ask for it. Start on what doesn't depend on it. Don't give a verdict until it arrives, or the user says to go on without it. If you look for it yourself on a blind run, search by file name only.
+
 1. Find the venture's file. Look in this conversation first, then in the user's artifacts, then in their Ventures folder in Drive if it is connected. Read the Overview, the Evidence ledger and the tab of any earlier stage the current one uses. If the request doesn't name a venture and more than one could match, ask which one in a single line before doing anything else. Never guess and grade the wrong ledger.
 2. Check memory for what you already know about the venture and the founder: where they live, languages, contacts, budget, other projects competing for their time.
 3. Never ask for something the doc or memory already holds. If the founder's message contradicts a saved fact, the message wins: add a new row to the Facts table, mark the old row "Replaced [date]", and say which fact changed. Never delete a row.
@@ -92,7 +98,7 @@ Create a tab only when its stage first runs. If tabs aren't available, use top-l
 
 ### Constraints first
 
-Before scoring, recommending a pivot or proposing a test, know the founder's operating constraints: where they can check things in person, which markets they can reach, test budget, and time. If memory or the doc doesn't answer this, ask in one short message, asking only for what is missing. If no one can answer (a scheduled run, or the founder has said to go ahead without questions), carry on and list each guess at the top of the output, one per line, starting "Assumption:". Do the same when some of a stage's inputs are missing but enough is there to start. A plan the founder can't run is not a plan. Recommend starting where the founder has control, then widening in stages.
+Before scoring, recommending a pivot or proposing a test, know the founder's operating constraints: where they can check things in person, which markets they can reach, test budget, and time. If memory or the doc doesn't answer this, ask in one short message, asking only for what is missing. If no one can answer (a scheduled run, or the founder has said to go ahead without questions), carry on and list each guess at the top of the output, one per line, starting "Assumption:". Do the same when some of a stage's inputs are missing but enough is there to start. If the founder is someone the user is assessing, they can't answer here: list the guesses and give the user the questions to send from `references/validate.md`. A plan the founder can't run is not a plan. Recommend starting where the founder has control, then widening in stages.
 
 ### Facts about the outside world
 
@@ -119,6 +125,7 @@ Give every claim that matters one level and a short reason. Don't use percentage
 These four are for facts. Confirmed, Refuted, Mixed and the other ledger words are for tests. Don't swap them.
 
 - A company's own page proves what it says or charges, not that its claims are true. Its price is Verified. "The best in town" is only Claimed.
+- "Opened" means you read the page itself in this session, in a browser or as full text. A tool's summary of a page, or a stored copy, earns Sourced at most. If a stored copy shows its date, give it. Reopen the live page before calling a price Verified.
 - Copies count once. Two sites repeating one claim are one source.
 - An AI sounding sure is not evidence. That includes you.
 - The weakest part sets the level of any conclusion built on it.

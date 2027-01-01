@@ -2,6 +2,18 @@
 
 Versions 2.3, 3.0-draft and 3.0 were for the Claude edition only. The ChatGPT edition went from 2.2 to 3.1.
 
+## 3.3, 1 January 2027
+
+Fixes from running 3.2 on a real venture assessment in Claude. 3.3 itself has not been run on a venture yet, or inside ChatGPT.
+
+- Missing facts are settled before the score when choosing a verdict, without marking down ideas that haven't launched
+- Willingness to pay scores the market, and paid proof for the founder has its own line
+- Rules for a blind run, a chat-only run and a missing attachment
+- "Opened" defined: a tool's summary or a stored copy earns Sourced at most
+- Questions to send the founder when it is someone else's venture
+- Research limit for the validate stage, and a checklist for website clients
+- TikTok note corrected
+
 ## 3.2, 1 January 2027
 
 Fixes from two rounds of outside review. Not yet tested on a live venture, or inside ChatGPT.

@@ -9,6 +9,20 @@ If the venture needs two groups to turn up (a marketplace, a directory, a platfo
 
 If the founder asks about several ideas at once, run this stage once per idea, each in its own venture file.
 
+**Research limit:** five rivals with prices, including at least one free or public option, and about 15 pages in all. Go further only if the next page could change the verdict, and say so. A full landscape belongs in the competitors stage.
+
+**Someone else's venture:** give the user these questions to send the founder, leaving out any already answered. Mark the ones that would change the verdict.
+
+1. How many paying clients have you had, and how many now?
+2. How did the last five find you?
+3. What exactly does each price include?
+4. How many hours a week can you give this, and how many are free now?
+5. What do you want to earn, and by when?
+6. Which licences, qualifications and insurance do you hold? Can you send copies?
+7. What can you spend on testing?
+
+**If a website is part of the work,** check the live site for: domain age, page title, sitemap, pages for each area or service, what each price includes, real photos, reviews, booking and payment, privacy notice, business details, and who can edit it. Reviews and results need the person's permission and proof on file, so check current ASA guidance before advising on them.
+
 ## 1. The 30-second assessment
 
 Two or three sentences: is this a real problem worth solving, or a solution looking for a problem?
@@ -34,6 +48,8 @@ Two or three sentences: is this a real problem worth solving, or a solution look
 | Founder fit | | Has the skills, hours and contacts | Lacks a must-have with no plan to get it |
 | **Total** | **/35** | | |
 
+**Score willingness to pay on the market, not on this founder.** Published prices alone earn 4 at most. A 5 needs signs that people buy, such as dated reviews or sales figures. Under the table, add one line: "Paid proof for this founder: yes, no or unknown", with its certainty level. It doesn't change the score, but it can decide the verdict.
+
 3 is average or unclear. 2 and 4 sit in between. Give a reason for each score, and name the weakest row. Judge market size against what the business is trying to be, so a small business isn't marked down for being small. If a row couldn't be researched, write "?" and don't guess.
 
 28 to 35: strong, validate fast and build. 21 to 27: promising, fix the weakest dimension first. 14 to 20: needs a major change to who it serves, what it offers or how it reaches them. Below 14: start over.
@@ -55,6 +71,14 @@ Each tests one assumption, in exact steps, inside the founder's constraints. Eac
 
 ## 5. Verdict
 
+Decide in this order, and stop at the first that applies:
+
+1. **Missing facts.** If a fact that could flip the verdict is still Claimed or Unproven, the verdict is not enough evidence, whatever the score. For a business already trading, unknown client history counts as one. For an idea that hasn't launched, having no customers yet doesn't: that is what the tests are for.
+2. **Any 1 in the scorecard.** It can't be build.
+3. **The score band.**
+
+Still give the score. With not enough evidence, you can name the best angle to test, labelled "Our judgement".
+
 One of:
 
 - **Build it**, with the single most important thing to do this week
@@ -66,6 +90,6 @@ Write the verdict, score and date on the Overview.
 
 ## 6. Ledger
 
-Add each experiment's assumption to the Evidence ledger as untested, following `ledger.md`, before any result exists.
+Add each experiment's assumption to the Evidence ledger as untested, following `ledger.md`, before any result exists. On a chat-only run, give them in chat instead.
 
 Under 1,500 words per idea.

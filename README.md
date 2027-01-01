@@ -2,7 +2,7 @@
 
 A founder toolkit skill for early ventures: validate an idea, research competitors, write customer interview scripts, set prices, plan the first build, rank several ventures, and grade test results against pass and fail marks set in advance. Every stage writes into one venture file per venture, so later stages build on earlier ones.
 
-Version 3.2, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
+Version 3.3, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
 
 ## Two editions
 

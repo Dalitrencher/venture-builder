@@ -7,7 +7,7 @@ A starting list, not a promise. These tools change often.
 | Need | Ask first | Known limits (January 2027) |
 | --- | --- | --- |
 | Instagram, Facebook, Threads | Muse or Meta AI | Only posts the account can see. Worked for Instagram |
-| TikTok | A person with the app | Stops at a sign-up page |
+| TikTok | Your own browser tool, then a person with the app | Varies. A profile and its counts loaded signed out on 1 January 2027, but the videos didn't. It can also stop at a sign-up page |
 | X | Grok | Not tested |
 | YouTube, Google Maps | Gemini | Not tested |
 | Reddit | Perplexity or ChatGPT | Not tested, and sources disagree |
