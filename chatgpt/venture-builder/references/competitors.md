@@ -13,7 +13,7 @@ If the venture has two customer sides, load `two-sided.md` and run the landscape
 
 ## 1. Landscape
 
-5 to 12 competitors. Include direct ones, indirect ones, and at least one informal substitute (a WhatsApp or Facebook group, word of mouth, a spreadsheet, doing it yourself) when that is what customers really use.
+5 to 8 competitors. Include direct ones, indirect ones, and at least one informal substitute (a WhatsApp or Facebook group, word of mouth, a spreadsheet, doing it yourself) when that is what customers really use.
 
 Always check for free or public alternatives that serve the same customers, and include any you find: a council or regional office (a film office, a business hub, a trade body), a free public directory, or a government scheme. They often cost the customer nothing, so they set the bar a paid offer has to beat. Some are better treated as partners or channels than as rivals: say which.
 

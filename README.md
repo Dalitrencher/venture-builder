@@ -1,8 +1,8 @@
 # Venture builder
 
-A founder toolkit skill for early ventures: validate an idea, research competitors, write customer interview scripts, set prices, plan the first build, rank several ventures, and grade test results against pass and fail marks set in advance. Every stage writes into one venture file per venture, so later stages build on earlier ones.
+A founder toolkit skill for early ventures, yours or a client's. It finds the holes in an idea, always gives a build, pivot or kill verdict, and says what would make it stronger. Every stage writes into one venture file, so later stages build on earlier ones.
 
-Version 3.3, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
+Version 4.0, 1 January 2027, both editions. See `CHANGELOG.md`. Adapted from Emotix's [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) v2.6.0 (MIT licence, see `LICENSE-emotix.txt`). Emotix 2.6.1 (22 December 2026) changed formatting only, so nothing from it needed bringing over.
 
 ## Two editions
 
@@ -31,17 +31,28 @@ Upload `dist/venture-builder-claude.skill` from the skill card or your skills se
 | Stage | Reference file |
 | --- | --- |
 | Validate | `references/validate.md` |
-| Grade results | `references/grade.md` |
+| Customer | `references/customer.md` |
 | Competitors | `references/competitors.md` |
 | Customer interviews | `references/interviews.md` |
 | Pricing | `references/pricing.md` |
 | Build | `references/build.md` |
+| Go to market | `references/go-to-market.md` |
+| Landing page | `references/landing-page.md` |
+| Grade results | `references/grade.md` |
+| Status | `references/status.md` |
 | Portfolio | `references/portfolio.md` |
+
+Loaded only when needed:
+
+| Extra | Reference file |
+| --- | --- |
+| Someone else's venture, and reports to share | `references/client.md` |
 | Evidence ledger rules | `references/ledger.md` |
+| Two-sided ventures | `references/two-sided.md` |
 | Asking other agents and checking reports | `references/agents.md` |
 | Google Drive folder setup | `references/drive-folder.md` |
 
-Validate, competitors and pricing also load `references/two-sided.md` when the venture has two customer sides.
+The reference files are identical in both editions. Only `SKILL.md` differs.
 
 ## Licence
 

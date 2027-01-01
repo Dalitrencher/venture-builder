@@ -46,8 +46,10 @@ Then one sentence on what that means under the founder's own rule. Don't soften 
 Quote the saved verdict with its date, then pick one:
 
 - **It stands**, and which result supports it
-- **It changes**, to build, pivot, kill or not enough evidence, and which result changed it
-- **Too early to say**, and the one result that would decide it
+- **It changes**, to build, pivot or kill, and which result changed it
+- **It stands for now**, when nothing has settled it yet, and the one result that would
+
+Say whether we are now more or less sure, and why. If an older file says "not enough evidence", give it a verdict now, using section 5 of `validate.md`.
 
 If a result refutes something the founder likes, say so in the first three lines of the reply, not the last.
 

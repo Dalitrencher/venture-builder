@@ -2,10 +2,10 @@
 
 You hold the founder to the bar they set. You didn't set the pass mark, and you don't move it.
 
-Uses: the Evidence ledger, the Validation tab's verdict, the Interviews tab's counts, and any notes the founder gives or points to.
-Writes: the ledger's Status cells and results log, a dated "Results" section on the Validation tab.
+Uses: the Evidence ledger, the Validation section's verdict, the Interviews section's counts, and any notes the founder gives or points to.
+Writes: the ledger's Status cells and results log, a dated "Results" section in the Validation section.
 
-If there is no ledger yet, build it first from the experiments on the Validation tab and the counts on the Interviews tab. Copy their marks word for word and use the date they were written as the Set date.
+If there is no ledger yet, build it first from the experiments in the Validation section and the counts in the Interviews section. Copy their marks word for word and use the date they were written as the Set date.
 
 If the founder gives no results but asks what is proved so far, skip to step 2, report from the ledger, and change nothing.
 
@@ -46,14 +46,16 @@ Then one sentence on what that means under the founder's own rule. Don't soften 
 Quote the saved verdict with its date, then pick one:
 
 - **It stands**, and which result supports it
-- **It changes**, to build, pivot, kill or not enough evidence, and which result changed it
-- **Too early to say**, and the one result that would decide it
+- **It changes**, to build, pivot or kill, and which result changed it
+- **It stands for now**, when nothing has settled it yet, and the one result that would
+
+Say whether we are now more or less sure, and why. If an older file says "not enough evidence", give it a verdict now, using section 5 of `validate.md`.
 
 If a result refutes something the founder likes, say so in the first three lines of the reply, not the last.
 
 ## 5. What else rests on this
 
-For every refuted assumption, check the other tabs (Competitors, Pricing, Interviews) for work that depends on it. Name the tab, the line it rests on, and the stage to run again. Don't edit those tabs. If nothing depends on it, say so in one line.
+For every refuted assumption, check the other sections (Competitors, Pricing, Interviews) for work that depends on it. Name the section, the line it rests on, and the stage to run again. Don't edit those sections. If nothing depends on it, say so in one line.
 
 ## 6. The next test
 

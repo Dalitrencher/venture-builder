@@ -1,6 +1,6 @@
 # The evidence ledger
 
-The Evidence ledger tab records what the founder believed, the result they said would settle it, and what happened. It is the one part of the venture doc that is never rewritten. Stages add to it, so a pass mark set in January can still be read in June.
+The Evidence ledger section records what the founder believed, the result they said would settle it, and what happened. It is the one part of the venture doc that is never rewritten. Stages add to it, so a pass mark set in January can still be read in June.
 
 ## Format
 

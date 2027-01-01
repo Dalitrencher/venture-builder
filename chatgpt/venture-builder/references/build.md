@@ -1,11 +1,11 @@
 # Stage: build
 
-You turn a verdict into the smallest thing worth building, and a brief the founder can hand to ChatGPT or Claude unchanged.
+You turn a verdict into the smallest thing worth building, and a brief the founder can hand to Claude or ChatGPT unchanged.
 
 Uses: the Validation section (verdict, weakest dimension), the Competitors section (the thing to do first), the Pricing section (what is charged and for what), the Evidence ledger (the assumption the build is meant to settle).
 Writes: the Build section, and the next action in the Overview section.
 
-Needs: a verdict of build or pivot. If the verdict is kill or not enough evidence, say so in one line and stop.
+Needs: a verdict of build or pivot. If it is kill, say so in one line and stop. If we are not very sure of it, say which test should come first, and keep the build small enough to throw away.
 
 ## 1. The one job
 
@@ -21,7 +21,7 @@ The shortest real path one customer takes, step by step: what they see, what the
 
 ## 4. Build brief
 
-Written so it can be pasted into ChatGPT or Claude with nothing else attached:
+Written so it can be pasted into Claude or ChatGPT with nothing else attached:
 
 - What it is, in two sentences, in the founder's words
 - Who it is for, and the one job it does for them
@@ -55,5 +55,5 @@ What to switch off, and what to stop spending, if the mark fails. Say it now, wh
 - The brief stands alone. It must not refer to the venture file, the ledger or this conversation.
 - No feature the Pricing section does not charge for, unless it is needed to deliver what is charged for.
 - Every estimate is marked "Estimate:" and shows its arithmetic.
-- No pitch deck, brand work or landing page copy. Those are other jobs.
+- For page copy, use `landing-page.md`.
 - Under 1,200 words.
